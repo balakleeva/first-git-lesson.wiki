@@ -1,0 +1,3 @@
+git commit -m "<commit message>"
+
+git push origin <branch name>
